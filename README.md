@@ -1,7 +1,8 @@
 # Code Analyzer unsupported-language fixture
 
-This repository intentionally contains only Elixir source. It exercises Code
-Analyzer's explicit `unsupported_language` preflight outcome.
+The `main` branch intentionally contains only Elixir source. The
+`supported-after-retry` branch adds TypeScript so Code Insights can demonstrate
+an unsupported repository becoming supported after a manual retry.
 
 <!-- IntentLab Code Analyzer unsupported-language preflight fixture. -->
 
